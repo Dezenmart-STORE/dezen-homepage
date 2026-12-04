@@ -1,4 +1,4 @@
-import { MARKETPLACE_URL, FOOD_URL, express } from "./links";
+import { MARKETPLACE_URL, FOOD_URL, EXPRESS_URL } from "./links";
 import { useState } from "react";
 
 const SERVICES = [
@@ -25,7 +25,7 @@ const SERVICES = [
     icon: "🚗",
     name: "DezenExpress",
     desc: "Book a ride, request pickup or send packages where they need to go.",
-    href: express("/express/customer"),
+    href: EXPRESS_URL,
     cta: "Use DezenExpress",
     available: true,
     highlight: true,
@@ -78,17 +78,17 @@ const SPOTLIGHTS = [
     actions: [
       {
         label: "Book a Ride →",
-        href: express("/express/customer"),
+        href: EXPRESS_URL,
         variant: "primary",
       },
       {
         label: "Send a Package →",
-        href: express("/express/customer/book-delivery"),
+        href: EXPRESS_URL,
         variant: "secondary",
       },
       {
         label: "Become a Rider →",
-        href: express("/express/rider/auth"),
+        href: EXPRESS_URL,
         variant: "accent",
       },
     ],
@@ -386,13 +386,13 @@ export default function App() {
               DezenFoods
             </a>
             <a
-              href={express("/express/customer")}
+              href={EXPRESS_URL}
               className="hover:text-white transition-colors no-underline"
             >
               DezenExpress
             </a>
             <a
-              href={express("/login")}
+              href={EXPRESS_URL}
               className="hover:text-white transition-colors no-underline"
             >
               Provider Login
